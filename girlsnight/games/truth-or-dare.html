@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truth or Dare | FunGames Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/game-styles.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-gamepad"></i>
+                <span>FunGames Hub</span>
+            </div>
+            <div class="user-profile">
+                <span id="username-display">Guest</span>
+                <button id="logout-btn">Log Out</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="game-screen">
+        <div class="container">
+            <div class="game-container">
+                <div class="game-header">
+                    <h2>Truth or Dare</h2>
+                    <p>Choose truth to answer a revealing question or dare to complete a challenge!</p>
+                </div>
+                <div class="game-content" id="truthOrDareContent">
+                    <p>Ready to play? Select your option below!</p>
+                </div>
+                <div class="game-actions">
+                    <button class="game-btn primary-btn" id="truthBtn">Truth</button>
+                    <button class="game-btn secondary-btn" id="dareBtn">Dare</button>
+                    <button class="game-btn danger-btn" id="newTruthOrDareBtn">New Challenge</button>
+                </div>
+                <a href="../games.html" class="back-to-games">Back to Games</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer content same as before -->
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 FunGames Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/games/truth-or-dare.js"></script>
+</body>
+</html>

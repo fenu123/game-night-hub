@@ -1,0 +1,168 @@
+/* Game Screen Styles */
+.game-screen {
+    padding: 50px 0;
+    min-height: 70vh;
+}
+
+.game-container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.game-header {
+    margin-bottom: 30px;
+}
+
+.game-header h2 {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.game-header p {
+    color: #666;
+}
+
+.game-content {
+    margin-bottom: 30px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-content p {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.game-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.game-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.primary-btn {
+    background-color: var(--primary);
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #5a4bd6;
+}
+
+.secondary-btn {
+    background-color: var(--secondary);
+    color: white;
+}
+
+.secondary-btn:hover {
+    background-color: #8e7cf0;
+}
+
+.danger-btn {
+    background-color: var(--danger);
+    color: white;
+}
+
+.danger-btn:hover {
+    background-color: #c0392b;
+}
+
+.back-to-games {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.back-to-games:hover {
+    text-decoration: underline;
+}
+
+/* Quiz Game Specific */
+.quiz-options {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.quiz-option {
+    background-color: #f5f6fa;
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: left;
+    border: 2px solid transparent;
+}
+
+.quiz-option:hover {
+    background-color: #e6e9f2;
+}
+
+.quiz-option.selected {
+    border-color: var(--primary);
+    background-color: #e6e9f2;
+}
+
+.quiz-option.correct {
+    border-color: var(--success);
+    background-color: rgba(0, 184, 148, 0.1);
+}
+
+.quiz-option.incorrect {
+    border-color: var(--danger);
+    background-color: rgba(214, 48, 49, 0.1);
+}
+
+.quiz-progress {
+    margin-bottom: 20px;
+    font-weight: 500;
+    color: var(--dark);
+}
+
+.quiz-score {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+@media (max-width: 480px) {
+    .game-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .game-btn {
+        width: 100%;
+    }
+    
+    .game-container {
+        padding: 20px;
+    }
+}

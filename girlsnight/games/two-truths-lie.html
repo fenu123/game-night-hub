@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Truths One Lie | FunGames Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/game-styles.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-gamepad"></i>
+                <span>FunGames Hub</span>
+            </div>
+            <div class="user-profile">
+                <span id="username-display">Guest</span>
+                <button id="logout-btn">Log Out</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="game-screen">
+        <div class="container">
+            <div class="game-container">
+                <div class="game-header">
+                    <h2>Two Truths One Lie</h2>
+                    <p>Can you spot the lie? Each player shares two true statements and one false one.</p>
+                </div>
+                <div class="game-content" id="twoTruthsOneLieContent">
+                    <p>Click the button below to generate statements for your turn!</p>
+                </div>
+                <div class="game-actions">
+                    <button class="game-btn primary-btn" id="generateStatementsBtn">Generate Statements</button>
+                    <button class="game-btn secondary-btn" id="revealLieBtn" style="display: none;">Reveal Lie</button>
+                </div>
+                <a href="../games.html" class="back-to-games">Back to Games</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer content same as before -->
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 FunGames Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/games/two-truths-lie.js"></script>
+</body>
+</html>
